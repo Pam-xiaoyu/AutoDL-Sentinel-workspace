@@ -1,0 +1,14 @@
+.venv/
+.local/
+__pycache__/
+*.pyc
+.DS_Store
+runs/
+
+# Private working notes and per-project linkage notes: kept local, never published
+/REVIEW_PLAN*.md
+/MERGE_NOTES.md
+/docs/linkage-*.md
+
+# Optional personal alert sound: a custom recording is never committed
+/asset/success.aiff

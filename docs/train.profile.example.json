@@ -1,0 +1,8 @@
+{
+  "name": "my-project",
+  "project_root": "/root/autodl-tmp/my_project",
+  "runs_subdir": "runs",
+  "local_runs_dir": "runs",
+  "cloud_venv_python": ".venv/bin/python",
+  "local_splits_dir": ""
+}
